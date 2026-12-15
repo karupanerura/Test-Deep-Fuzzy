@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/Test-Deep-Fuzzy.svg?branch=master)](https://travis-ci.org/karupanerura/Test-Deep-Fuzzy) [![Coverage Status](http://codecov.io/github/karupanerura/Test-Deep-Fuzzy/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/Test-Deep-Fuzzy?branch=master)
+[![Actions Status](https://github.com/karupanerura/Test-Deep-Fuzzy/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Test-Deep-Fuzzy/actions) [![Coverage Status](http://codecov.io/github/karupanerura/Test-Deep-Fuzzy/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/Test-Deep-Fuzzy?branch=master)
 # NAME
 
 Test::Deep::Fuzzy - fuzzy number comparison with Test::Deep
